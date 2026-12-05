@@ -11,6 +11,7 @@ import { rehypeHeadingIds, unified } from "@astrojs/markdown-remark";
 import rehypeCallouts from "rehype-callouts";
 import rehypeKatex from "rehype-katex";
 import remarkMath from "remark-math";
+import "katex/dist/contrib/mhchem.mjs";
 import {
   transformerNotationDiff,
   transformerNotationHighlight,
@@ -24,6 +25,7 @@ import {
 } from "./src/utils/rehypeInlineToc";
 import { rehypeMermaid } from "./src/utils/rehypeMermaid";
 import config from "./astro-paper.config";
+
 
 /**
  * Deployment path (Astro `base`).
